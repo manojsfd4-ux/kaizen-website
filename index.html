@@ -5,9 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kaizen Enterprises — Electrical Control Panels, Panel Bodies & Poultry Raking Machines | Safidon, Haryana</title>
 <meta name="description" content="Kaizen Enterprises manufactures premium electrical control panels, truck panel bodies and poultry raking machines. Powder coating, phosphating, laser cutting & CNC bending in Safidon, Haryana.">
+<meta name="theme-color" content="#0a1730">
+<link rel="canonical" href="https://kaizenenter.com/">
+
+<!-- Link preview on WhatsApp / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kaizen Enterprises">
+<meta property="og:title" content="Kaizen Enterprises — Control Panels, Panel Bodies & Poultry Raking Machines">
+<meta property="og:description" content="Custom-built electrical control panels, truck panel bodies and poultry raking machines. Powder coating, phosphating, laser cutting & CNC bending — Safidon, Haryana.">
+<meta property="og:url" content="https://kaizenenter.com/">
+<meta property="og:image" content="https://kaizenenter.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kaizen Enterprises — Where Ideas Take Shape">
+<meta name="twitter:description" content="Custom-built control panels, panel bodies and poultry raking machines — Safidon, Haryana.">
+<meta name="twitter:image" content="https://kaizenenter.com/assets/og-image.jpg">
+
+<!-- Browser tab icon -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script>
+/* marks that JS is alive, so scroll-reveal styles can safely hide content */
+if('IntersectionObserver' in window){document.documentElement.className+=' js';}
+</script>
 <style>
 :root{
   --navy-950:#060f22;
@@ -242,6 +268,14 @@ section{position:relative}
 .cinfo .row h4{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:600;margin-bottom:2px}
 .cinfo .row a,.cinfo .row span{color:#eef4ff;font-size:17px;font-weight:500}
 .cinfo .row a:hover{color:var(--blue-bright)}
+.mapbox{margin-top:22px;border-radius:14px;overflow:hidden;border:1px solid var(--line);line-height:0}
+.mapbox iframe{width:100%;height:240px;border:0;filter:grayscale(.25) contrast(1.05)}
+.skip{position:absolute;left:0;top:0;transform:translateY(-120%);background:var(--blue);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;z-index:200;font-weight:600;transition:transform .2s}
+.skip:focus{transform:translateY(0)}
+:focus-visible{outline:2.5px solid var(--blue-bright);outline-offset:3px;border-radius:4px}
+.field input:invalid:not(:placeholder-shown){border-color:#e0574f}
+.form-err{color:#ff9b94;font-size:13px;margin-top:10px;display:none}
+.form-err.show{display:block}
 .form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px}
 .form h3{font-size:24px;text-transform:uppercase;color:#fff;font-weight:600;margin-bottom:6px}
 .form p{color:var(--muted);font-size:14px;margin-bottom:22px}
@@ -277,8 +311,10 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,195,104,.5)}70%{box-shadow:0 0 0 16px rgba(37,195,104,0)}100%{box-shadow:0 0 0 0 rgba(37,195,104,0)}}
 .wa-float:hover{transform:scale(1.08)}
 
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
+/* content only starts hidden when JS is running to reveal it again,
+   so the page stays fully readable if scripts fail or are blocked */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
 
 /* ---------- responsive ---------- */
 @media(max-width:980px){
@@ -301,6 +337,9 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
   .navlinks .nav-cta{margin:10px 24px;width:auto}
   .burger{display:flex}
   .two{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
   .pad{padding:70px 0}
   .cta-inner{flex-direction:column;align-items:flex-start}
   .foot-grid{grid-template-columns:1fr}
@@ -310,8 +349,42 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
   .reveal{opacity:1;transform:none}
 }
 </style>
+<!-- Business details for Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://kaizenenter.com/#business",
+  "name": "Kaizen Enterprises",
+  "slogan": "Where Ideas Take Shape",
+  "url": "https://kaizenenter.com/",
+  "image": "https://kaizenenter.com/assets/og-image.jpg",
+  "email": "kaizenenterindia@gmail.com",
+  "telephone": "+91-7056665110",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Purani Chungi",
+    "addressLocality": "Safidon",
+    "addressRegion": "Haryana",
+    "postalCode": "126112",
+    "addressCountry": "IN"
+  },
+  "description": "Manufacturer of custom electrical control panels, truck panel bodies and poultry raking machines. In-house powder coating, phosphating, laser cutting and CNC bending.",
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Electrical Control Panels" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Panel Bodies" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Poultry Raking Machine" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Powder Coating" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phosphating" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Laser Cutting" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CNC Bending" } }
+  ]
+}
+</script>
 </head>
 <body>
+
+<a href="#products" class="skip">Skip to products</a>
 
 <!-- NAV -->
 <header id="top">
@@ -356,7 +429,7 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
       </div>
     </div>
     <div class="hero-card reveal in">
-      <img src="assets/control-panels.jpg" alt="Kaizen Enterprises premium electrical control panels">
+      <img src="assets/control-panels.jpg" width="1598" height="528" fetchpriority="high" decoding="async" alt="Range of Kaizen Enterprises electrical control panels, open and closed, showing internal wiring">
       <div class="tag">Premium <b>Electrical Control Panels</b> — Custom built. Powder coated.</div>
     </div>
   </div>
@@ -398,7 +471,7 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
 
     <!-- Control panels feature -->
     <div class="feature-panel reveal">
-      <div class="imgwrap"><img src="assets/control-panels.jpg" alt="Range of Kaizen electrical control panels"></div>
+      <div class="imgwrap"><img src="assets/control-panels.jpg" width="1598" height="528" loading="lazy" decoding="async" alt="Kaizen electrical control panels with push buttons, indicators and internal MCB wiring"></div>
       <div class="body">
         <h3>Electrical Control Panels</h3>
         <p>Custom-built, powder-coated and precision-engineered enclosures for industrial applications — heavy-duty locks, leak-proof gaskets and corrosion-resistant construction. Available in standard models or fully custom sizes and layouts.</p>
@@ -413,7 +486,7 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
     <!-- Two product cards -->
     <div class="two">
       <div class="pcard reveal">
-        <div class="ph"><img src="assets/panel-bodies.jpg" alt="Kaizen truck panel body"></div>
+        <div class="ph"><img src="assets/panel-bodies.jpg" width="834" height="621" loading="lazy" decoding="async" alt="Kaizen truck panel body fitted on a commercial load vehicle"></div>
         <div class="pc">
           <h3>Panel Bodies</h3>
           <div class="tagline">Durable · Reliable · Built to perform</div>
@@ -421,7 +494,7 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
         </div>
       </div>
       <div class="pcard reveal">
-        <div class="ph"><img src="assets/poultry-raking.jpg" alt="Kaizen poultry raking machine"></div>
+        <div class="ph"><img src="assets/poultry-raking.jpg" width="861" height="663" loading="lazy" decoding="async" alt="Kaizen poultry raking machine with steel tines and spring rake assembly"></div>
         <div class="pc">
           <h3>Poultry Raking Machine</h3>
           <div class="tagline">Efficient · Strong · Made for productivity</div>
@@ -531,11 +604,19 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
         </div>
         <div class="row">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b9bff" stroke-width="1.9"><path d="M12 21s7-5.7 7-11a7 7 0 00-14 0c0 5.3 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
-          <div><h4>Address</h4><span>Purani Chungi, Safidon,<br>Haryana — 126112, India</span></div>
+          <div><h4>Address</h4>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Purani+Chungi+Safidon+Haryana+126112" target="_blank" rel="noopener">Purani Chungi, Safidon,<br>Haryana — 126112, India</a>
+          </div>
         </div>
         <div class="row">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b9bff" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg></div>
           <div><h4>Web</h4><span>kaizenenter.com</span></div>
+        </div>
+        <div class="mapbox">
+          <iframe
+            src="https://maps.google.com/maps?q=Purani%20Chungi%2C%20Safidon%2C%20Haryana%20126112&amp;z=14&amp;output=embed"
+            title="Kaizen Enterprises location — Purani Chungi, Safidon, Haryana"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
 
@@ -556,6 +637,7 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
         </div>
         <div class="field"><label for="msg">Details</label><textarea id="msg" name="msg" placeholder="Sizes, quantity, timeline…"></textarea></div>
         <button type="submit" class="btn btn-wa">Send via WhatsApp</button>
+        <p class="form-err" id="formErr" role="alert">Please fill in your name and phone number.</p>
         <div class="form-note">Submitting opens WhatsApp with your enquiry pre-filled to +91 70566 65110.</div>
       </form>
     </div>
@@ -573,9 +655,10 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
         </a>
         <p>Custom-built electrical control panels, panel bodies and poultry raking machines — engineered, coated and finished in Safidon, Haryana.</p>
         <div class="social">
-          <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2 0-3 1-3 3v2H8v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-          <a href="#" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8H4v12h2.9V8zM5.4 3.5A1.7 1.7 0 105.4 7a1.7 1.7 0 000-3.5zM20 20h-2.9v-6.3c0-1.6-.6-2.4-1.8-2.4-1 0-1.6.7-1.8 1.4-.1.2-.1.6-.1.9V20H9.5V8h2.8v1.6c.5-.8 1.4-1.9 3.3-1.9 2.4 0 4.4 1.6 4.4 5V20z"/></svg></a>
+          <a href="https://wa.me/917056665110" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1l1.8.9c.2.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+          <a href="tel:+917056665110" aria-label="Call us" title="Call us"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.3 0 .7-.2 1l-2.3 2.3z"/></svg></a>
+          <a href="mailto:kaizenenterindia@gmail.com" aria-label="Email us" title="Email us"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Purani+Chungi+Safidon+Haryana+126112" target="_blank" rel="noopener" aria-label="Find us on the map" title="Find us on the map"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.7 7-11a7 7 0 00-14 0c0 5.3 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></a>
         </div>
       </div>
       <div>
@@ -614,20 +697,64 @@ footer{background:var(--navy-950);border-top:1px solid var(--line);padding:56px 
 document.getElementById('yr').textContent=new Date().getFullYear();
 // mobile menu
 const burger=document.getElementById('burger'),menu=document.getElementById('menu');
-burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('active')});
-menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+burger.setAttribute('aria-expanded','false');
+burger.addEventListener('click',()=>{
+  const open=menu.classList.toggle('open');
+  burger.classList.toggle('active',open);
+  burger.setAttribute('aria-expanded',String(open));
+});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  menu.classList.remove('open');
+  burger.setAttribute('aria-expanded','false');
+}));
+// close the menu on Escape or when clicking outside it
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&menu.classList.contains('open')){
+    menu.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.focus();
+  }
+});
+document.addEventListener('click',e=>{
+  if(menu.classList.contains('open')&&!menu.contains(e.target)&&!burger.contains(e.target)){
+    menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+  }
+});
 // reveal on scroll
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 // quote form -> whatsapp
 document.getElementById('quoteForm').addEventListener('submit',function(e){
   e.preventDefault();
+  const err=document.getElementById('formErr');
   const n=document.getElementById('name').value.trim();
   const p=document.getElementById('phone').value.trim();
   const pr=document.getElementById('product').value;
   const m=document.getElementById('msg').value.trim();
-  const text=`Hi Kaizen Enterprises,%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0AInterested in: ${encodeURIComponent(pr)}%0ADetails: ${encodeURIComponent(m)}`;
-  window.open(`https://wa.me/917056665110?text=${text}`,'_blank');
+
+  // don't send an empty enquiry
+  if(!n || !p){
+    err.textContent='Please fill in your name and phone number.';
+    err.classList.add('show');
+    (!n?document.getElementById('name'):document.getElementById('phone')).focus();
+    return;
+  }
+  if(p.replace(/\D/g,'').length<10){
+    err.textContent='Please enter a valid phone number (at least 10 digits).';
+    err.classList.add('show');
+    document.getElementById('phone').focus();
+    return;
+  }
+  err.classList.remove('show');
+
+  const lines=[
+    'Hi Kaizen Enterprises,',
+    'Name: '+n,
+    'Phone: '+p,
+    'Interested in: '+pr
+  ];
+  if(m) lines.push('Details: '+m);
+  const url='https://wa.me/917056665110?text='+encodeURIComponent(lines.join('\n'));
+  const w=window.open(url,'_blank','noopener');
+  if(!w) window.location.href=url; // fallback if the popup is blocked
 });
 </script>
 </body>

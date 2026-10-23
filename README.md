@@ -1,86 +1,54 @@
-# Kaizen Enterprises — Company Website
+# Kaizen Enterprises — kaizenenter.com
 
-Static website for **Kaizen Enterprises** (Safidon, Haryana) — electrical control
-panels, panel bodies, poultry raking machines, and metal finishing services.
-Built as a single-page site with no build step. Just static HTML/CSS/JS.
+Static website for **Kaizen Enterprises**, Safidon (Haryana) — electrical control
+panels, truck panel bodies, poultry raking machines, and metal finishing services.
+No build step: plain HTML, CSS and JavaScript.
 
 ## Files
 
 ```
-index.html          → the whole website
-assets/             → product photos
-  control-panels.jpg
-  panel-bodies.jpg
-  poultry-raking.jpg
-CNAME               → custom domain (kaizenenter.com)
-.nojekyll           → tells GitHub Pages to serve files as-is
+index.html              → the whole website
+404.html                → shown if someone opens a wrong link
+assets/
+  control-panels.jpg    → control panel range
+  panel-bodies.jpg      → truck panel body
+  poultry-raking.jpg    → poultry raking machine
+  og-image.jpg          → preview picture for WhatsApp / Facebook links
+  favicon.svg           → browser tab icon
+  apple-touch-icon.png  → icon when saved to a phone home screen
+CNAME                   → custom domain (kaizenenter.com)
+robots.txt              → lets search engines crawl the site
+sitemap.xml             → page list for Google
+.nojekyll               → tells GitHub Pages to serve files as-is
 ```
 
----
+## How to update the site on GitHub
 
-## Option A — Publish from the GitHub website (no commands)
+1. Open your repository on github.com.
+2. Click **Add file → Upload files**.
+3. Drag in everything from this folder (keep the `assets` folder as a folder).
+4. Click **Commit changes**.
+5. The live site updates in about a minute. Press **Ctrl+F5** in the browser to
+   see changes immediately.
 
-1. Create a GitHub account at https://github.com (if you don't have one).
-2. Click **New repository** (top-right **+** → *New repository*).
-   - Repository name: `kaizen-website` (any name works)
-   - Visibility: **Public**
-   - Click **Create repository**.
-3. On the new repo page click **uploading an existing file**.
-4. Drag **all** these into the box: `index.html`, the `assets` folder,
-   `CNAME`, `.nojekyll`. Click **Commit changes**.
-5. Go to **Settings → Pages** (left sidebar).
-   - **Source:** *Deploy from a branch*
-   - **Branch:** `main` and folder `/ (root)` → **Save**.
-6. Wait ~1 minute. Your site goes live at:
-   `https://<your-username>.github.io/kaizen-website/`
+## Changing things later
 
-## Option B — Publish with Git (command line)
+| What to change | Where |
+|---|---|
+| Phone number | search `7056665110` in `index.html` |
+| Email | search `kaizenenterindia@gmail.com` |
+| Address | search `Purani Chungi` |
+| Product photos | replace the file in `assets/`, keep the same filename |
+| Social media links | footer — look for `class="social"` |
 
-```bash
-git init
-git add .
-git commit -m "Kaizen Enterprises website"
-git branch -M main
-git remote add origin https://github.com/<your-username>/kaizen-website.git
-git push -u origin main
-```
+### Adding social media pages
+The footer currently links to WhatsApp, phone, email and the map. To add
+Facebook / Instagram / LinkedIn, replace one of those `<a href="...">` tags in
+the `class="social"` block with your page URL.
 
-Then do step 5 above (Settings → Pages) to turn Pages on.
+## Notes
 
----
-
-## Connect your own domain (kaizenenter.com)
-
-The `CNAME` file already sets the domain to **kaizenenter.com**.
-After Pages is live:
-
-1. In **Settings → Pages → Custom domain**, confirm `kaizenenter.com` is filled
-   in, then tick **Enforce HTTPS** (available after DNS verifies).
-2. At your **domain registrar** (where you bought kaizenenter.com), add these DNS
-   records:
-
-   **Apex domain (kaizenenter.com)** — four A records:
-   ```
-   A   @   185.199.108.153
-   A   @   185.199.109.153
-   A   @   185.199.110.153
-   A   @   185.199.111.153
-   ```
-   **www subdomain:**
-   ```
-   CNAME   www   <your-username>.github.io
-   ```
-3. DNS can take a few minutes to a few hours. Once it resolves, the site loads at
-   https://kaizenenter.com.
-
-> If you are **not** using a custom domain yet, delete the `CNAME` file — the site
-> will simply stay on the `github.io` URL.
-
----
-
-## Editing content later
-
-- Phone / email / address: search for them in `index.html` and replace.
-- Social links: find the `class="social"` block in the footer and the top nav —
-  replace the `href="#"` values with your Facebook / Instagram / LinkedIn URLs.
-- Product photos: replace the files in `assets/` (keep the same filenames).
+- The enquiry form does not need a server — it opens WhatsApp with the message
+  already typed, addressed to +91 70566 65110.
+- The site works even if JavaScript is blocked; content stays readable.
+- Tested with no horizontal scrolling from 320px (small phones) up to 1920px.
